@@ -30,3 +30,12 @@ JuliaLocalPreferences.toml
 
 # Conda environment and metadata created in the project directory by the CondaPkg package
 .CondaPkg/
+
+# Image files
+*.pbm
+*.pgm
+*.ppm
+*.png
+*.jpeg
+*.jpg
+*.eps
