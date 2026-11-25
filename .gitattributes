@@ -1,0 +1,12 @@
+* text=auto eol=lf
+*.jl    text
+*.md    text
+LICENSE text
+
+*.ppm  binary
+*.pgm  binary
+*.pbm  binary
+*.png  binary
+*.jpeg binary
+*.jpg  binary
+*.eps  binary
