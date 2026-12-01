@@ -39,3 +39,5 @@ JuliaLocalPreferences.toml
 *.jpeg
 *.jpg
 *.eps
+input/
+output/
