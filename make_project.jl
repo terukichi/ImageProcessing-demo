@@ -12,3 +12,7 @@ Pkg.activate("./")
 
 Pkg.add(url="https://github.com/terukichi/ImageProcessing.git")
 Pkg.activate()
+
+if !isdir("./input/")
+    mkdir("./input/")
+end
