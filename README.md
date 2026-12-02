@@ -15,7 +15,7 @@
 
 This repository is example of [ImageProcessing](https://github.com/terukichi/ImageProcessing)'s usage.
 
-## Installation
+## Installation & Pre-process
 
 1. Clone this repository
 
@@ -23,11 +23,19 @@ This repository is example of [ImageProcessing](https://github.com/terukichi/Ima
 git clone https://github.com/terukichi/ImageProcessing-demo.git
 ```
 
-2. Install [ImageProcessing](https://github.com/terukichi/ImageProcessing)
+2. Move to the Directory
+
+```shell
+cd ./ImageProcessing-demo/
+```
+
+3. Install [ImageProcessing](https://github.com/terukichi/ImageProcessing)
 
 ```julia
 julia make_project.jl
 ```
+
+4. Put your image file as `input.pgm` and `input.ppm` in `./input/`
 
 ## Usage
 
