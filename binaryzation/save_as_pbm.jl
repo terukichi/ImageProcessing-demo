@@ -14,10 +14,10 @@ end
 
 pgm_img = load("./input/input.pgm")
 
-save("./output/normalBinaryzation.pbm", pgm_img)
-println("./output/normalBinaryzation.pbm was saved")
+save("./output/pgm.pbm", pgm_img)
+println("./output/pgm.pbm was saved")
 
 ppm_img = load("./input/input.ppm")
 
-save("./output/normalBinaryzation.pbm", ppm_img)
-println("./output/normalBinaryzation.pbm was saved")
+save("./output/ppm.pbm", ppm_img)
+println("./output/ppm.pbm was saved")
